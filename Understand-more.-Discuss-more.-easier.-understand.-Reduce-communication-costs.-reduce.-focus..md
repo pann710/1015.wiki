@@ -1,0 +1,1 @@
+Understand more. Discuss more. easier. understand. Reduce communication costs. reduce. focus.
