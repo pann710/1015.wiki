@@ -1,0 +1,1 @@
+Be capable. Own. Help yourself. make money. Buy. Provide better service.
