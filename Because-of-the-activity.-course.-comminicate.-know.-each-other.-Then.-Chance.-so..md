@@ -1,0 +1,1 @@
+Because of the activity. course. comminicate. know. each other. Then. Chance. so.
